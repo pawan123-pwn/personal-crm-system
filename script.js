@@ -1,0 +1,1 @@
+function add(){let n=document.getElementById('n');if(!n.value)return;let li=document.createElement('li');li.textContent=n.value;document.getElementById('list').appendChild(li);n.value='';}
